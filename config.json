@@ -65,6 +65,20 @@
       "description": "Create a task management REST API using FastAPI routes, Pydantic validation, and appropriate HTTP responses.",
       "path": "assignments/fastapi-rest-api",
       "dueDate": "2027-01-05"
+    },
+    {
+      "id": "python-testing",
+      "title": "Testing Python Applications",
+      "description": "Practice writing pytest unit tests for normal behavior, errors, and boundary values.",
+      "path": "assignments/python-testing",
+      "dueDate": "2027-01-05",
+      "attachments": [
+        {
+          "name": "Gradebook Module",
+          "file": "gradebook.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
