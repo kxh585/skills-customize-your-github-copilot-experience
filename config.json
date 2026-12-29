@@ -58,6 +58,13 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "fastapi-rest-api",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Create a task management REST API using FastAPI routes, Pydantic validation, and appropriate HTTP responses.",
+      "path": "assignments/fastapi-rest-api",
+      "dueDate": "2027-01-05"
     }
   ]
 }
